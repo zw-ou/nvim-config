@@ -9,6 +9,7 @@ local servers = {
   'neocmake',
   'gopls',
   'jsonls',
+  'lemminx',
   'lua_ls',
   'marksman',
   'ruff',
