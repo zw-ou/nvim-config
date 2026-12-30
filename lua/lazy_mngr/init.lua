@@ -64,7 +64,7 @@ require("lazy").setup({
   },
 })
 
--- Local plugins tracked as git submodules under `plugins/`
+-- Local plugins bundled under `plugins/`
 local grayveil_path = vim.fn.stdpath("config") .. "/plugins/grayveil.nvim"
 if (vim.uv or vim.loop).fs_stat(grayveil_path) then
   vim.opt.rtp:prepend(grayveil_path)
