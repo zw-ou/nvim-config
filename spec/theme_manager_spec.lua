@@ -184,7 +184,7 @@ describe('macOS appearance sync', function()
     vim.cmd.colorscheme 'x'
     assert.are.same('x', vim.g.colors_name)
     assert.are.same('light', vim.o.background)
-    assert.are.same(0xd8d9df, vim.api.nvim_get_hl(0, { name = 'Normal', link = false }).bg)
+    assert.are.same(0xfbf9f6, vim.api.nvim_get_hl(0, { name = 'Normal', link = false }).bg)
 
     vim.o.background = 'dark'
     assert.are.same(0x050505, vim.api.nvim_get_hl(0, { name = 'Normal', link = false }).bg)
@@ -194,6 +194,6 @@ describe('macOS appearance sync', function()
       return completed_async == 1
     end))
     assert.are.same('light', vim.o.background)
-    assert.are.same(0xd8d9df, vim.api.nvim_get_hl(0, { name = 'Normal', link = false }).bg)
+    assert.are.same(0xfbf9f6, vim.api.nvim_get_hl(0, { name = 'Normal', link = false }).bg)
   end)
 end)
