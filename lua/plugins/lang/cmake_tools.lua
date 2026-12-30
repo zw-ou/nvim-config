@@ -14,7 +14,7 @@ return {
     },
     cmake_build_options = { '-j 10' },
     cmake_build_directory = function()
-      return 'build'
+      return 'build/${variant:buildType}'
     end,
     cmake_kits_path = '~/.local/share/CMakeTools/cmake-tools-kits.json',
     cmake_runner = {
